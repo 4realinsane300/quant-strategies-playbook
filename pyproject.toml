@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-strategies-playbook"
+version = "1.0.0"
+description = "30 quant trading strategies: formula, plain-English logic, Python code and tests for each"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["quant", "trading", "algorithmic-trading", "backtesting", "statistical-arbitrage", "momentum", "mean-reversion"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business :: Financial :: Investment"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/4realinsane300/quant-strategies-playbook"
+
+[tool.setuptools]
+packages = ["qsp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
